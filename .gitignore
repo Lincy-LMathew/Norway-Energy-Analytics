@@ -1,0 +1,4 @@
+data_bronze/
+data_silver/
+__pycache__/
+*.pyc
